@@ -739,8 +739,9 @@ Facial data is sensitive data: everything is opt-in, within a single album and w
 
 ## Shared demo account (Backend)
 
-- **What it is:** an organizer account whose password the owner shares to show the panel (`DEMO_ORGANIZER_EMAIL` in the backend's `demo-account.ts`). Its events are fictional drafts.
-- **Never public:** publishing one of its events is refused («La cuenta demo no puede publicar eventos. Guárdalo como borrador.»), also for a super administrator, so no new event alert goes out. Its organizer page and its brand pages answer 404.
+- **What it is:** an organizer account whose password the owner shares to show the panel (`DEMO_ORGANIZER_EMAIL` in the backend's `demo-account.ts`). Its events are fictional: drafts, and one published by a script with fictional registrations, payments and kits, so «Inscripciones», «Pagos» and «Entrega de kits» have something to show.
+- **Never public:** publishing one of its events is refused («La cuenta demo no puede publicar eventos. Guárdalo como borrador.»), also for a super administrator, so no new event alert goes out. Its organizer page and its brand pages answer 404. Its published event works in its panel only: the lists, event page, cover, results, podiums, sponsors, albums, passports and circuits leave it out, and so do the super administrator's platform metrics (`hiddenOrganizerSql`).
+- **Its registrations:** 26 fictional people, registered by 8 fictional athlete accounts without email or password (ids `dec0de00-…`), so no notice reaches anyone.
 
 ## WhatsApp notices (Backend and Web, beta-launch block G)
 
