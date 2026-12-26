@@ -2,6 +2,13 @@
 
 Last update: 2026-12-26, Claude Code (shared demo account kept private, live).
 
+## E-mail with Resend (2026-12-26, not active yet)
+
+The owner chose Resend. How to switch and go back: [deployment.md](operations/deployment.md#email-smtp).
+
+- **Until the owner runs the script, do not run `deploy-api.sh`:** `render.yaml` already points to Resend and `.env.beta` still has the Gmail password, so mail would stop.
+- **Backend:** every mail asks people to write to `hola@runkay.com`, also its `Reply-To`, and event notices stop at 50 every 24 hours. It works the same with Gmail.
+
 ## Shared demo account kept private (2026-12-26)
 
 Owner's request, API only. [runkay-backend#83](https://github.com/jdanielarenasv/runkay-backend/pull/83), live since 2026-12-26 at 08:26 (Lima) as API release `07f2f47`. How it works: [FEATURES.md](../FEATURES.md#shared-demo-account-backend).

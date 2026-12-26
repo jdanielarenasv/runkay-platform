@@ -50,7 +50,7 @@ services:
             RUNKAY_PHOTO_WORKER_INTERVAL_MS: ${RUNKAY_PHOTO_WORKER_INTERVAL_MS:-3000}
             RUNKAY_REMINDER_WORKER_INTERVAL_MS: ${RUNKAY_REMINDER_WORKER_INTERVAL_MS:-600000}
             RUNKAY_EVENT_NOTICE_WORKER_INTERVAL_MS: ${RUNKAY_EVENT_NOTICE_WORKER_INTERVAL_MS:-60000}
-            RUNKAY_EVENT_NOTICE_DAILY_LIMIT: ${RUNKAY_EVENT_NOTICE_DAILY_LIMIT:-300}
+            RUNKAY_EVENT_NOTICE_DAILY_LIMIT: ${RUNKAY_EVENT_NOTICE_DAILY_LIMIT:-50}
             # Photo sales (E2). «filename» and «simulated» (from .env.example) only take effect with
             # docker-compose.dev.yml; with NODE_ENV=production they are ignored and a real deployment forbids them.
             RUNKAY_DOWNLOAD_SECRET: ${RUNKAY_DOWNLOAD_SECRET:-}
