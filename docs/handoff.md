@@ -1,6 +1,14 @@
 # Handoff between agents
 
-Last update: 2026-12-25, Claude Code (publish an event from the site, live).
+Last update: 2026-12-26, Claude Code (shared demo account kept private, live).
+
+## Shared demo account kept private (2026-12-26)
+
+Owner's request, API only. [runkay-backend#83](https://github.com/jdanielarenasv/runkay-backend/pull/83), live since 2026-12-26 at 08:26 (Lima) as API release `07f2f47`. How it works: [FEATURES.md](../FEATURES.md#shared-demo-account-backend).
+
+- **To go back:** image `runkay-beta-api:before-07f2f47`. No migration.
+- **Checked live:** the demo organizer page answers 404 and real organizer and event pages still answer. The refusal to publish is covered by `test/demo-account.e2e-spec.ts`; nobody has tried it live yet.
+- **Web cache:** a public page that starts answering 404 because of an API release keeps its last good copy, since a 404 is never cached over it. Delete its tag (`organizer:<id>`) from Vercel's cache; invalidating it is not enough.
 
 ## Publish an event from the site (2026-12-25)
 
