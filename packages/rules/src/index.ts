@@ -3,6 +3,7 @@ export * from './accounts.js';
 export * from './contact.js';
 export * from './dashboard.js';
 export * from './dashboard-periods.js';
+export * from './demo-account.js';
 export * from './events.js';
 export * from './password.js';
 export * from './phone-sign-in.js';
