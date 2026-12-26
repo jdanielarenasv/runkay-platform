@@ -737,6 +737,11 @@ Facial data is sensitive data: everything is opt-in, within a single album and w
 - **Registration wizard:** «Yo» is preselected only when the account has nobody in its care, so a parent who does not run can register only the minors.
 - **Demo path:** [.agents/tasks/archive/beta-launch/DEMO_SCRIPT.md](.agents/tasks/archive/beta-launch/DEMO_SCRIPT.md).
 
+## Shared demo account (Backend)
+
+- **What it is:** an organizer account whose password the owner shares to show the panel (`DEMO_ORGANIZER_EMAIL` in the backend's `demo-account.ts`). Its events are fictional drafts.
+- **Never public:** publishing one of its events is refused («La cuenta demo no puede publicar eventos. Guárdalo como borrador.»), also for a super administrator, so no new event alert goes out. Its organizer page and its brand pages answer 404.
+
 ## WhatsApp notices (Backend and Web, beta-launch block G)
 
 - **Opt-in:** «Recibir avisos por WhatsApp» in «Mi perfil», next to the phone. It is off by default and needs a phone (400 «Para recibir avisos por WhatsApp, escribe tu celular.» in `errors.whatsappNotices`). It stores the consent version (`WHATSAPP_NOTICE_CONSENT_VERSION` in `@runkay/rules`) and date (`athlete_profiles.whatsappNoticeConsentVersion` and `whatsappNoticeConsentAt`), and shows «Activado el {fecha}». Removing the phone turns it off. Email and the bell work without it.
